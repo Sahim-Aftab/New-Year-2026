@@ -150,3 +150,50 @@ p {
         opacity: 0;
     }
 }
+
+/* Responsive design for different devices */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+    
+    h1 {
+        font-size: clamp(1.5rem, 8vw, 2.5rem);
+        margin-bottom: 20px;
+    }
+    
+    p {
+        font-size: clamp(0.9rem, 4vw, 1.1rem);
+        max-width: 100%;
+        margin-bottom: 30px;
+    }
+    
+    .next-btn {
+        padding: 12px 30px;
+        font-size: clamp(0.9rem, 4vw, 1.1rem);
+        margin: 30px auto;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+    
+    h1 {
+        font-size: clamp(1.2rem, 10vw, 2rem);
+        margin-bottom: 15px;
+    }
+    
+    p {
+        font-size: clamp(0.8rem, 5vw, 1rem);
+        line-height: 1.6;
+        margin-bottom: 25px;
+    }
+    
+    .next-btn {
+        padding: 10px 25px;
+        font-size: clamp(0.8rem, 5vw, 1rem);
+        margin: 25px auto;
+    }
+}
