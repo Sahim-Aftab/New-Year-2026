@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rate My Friendship</title>
+    <link rel="stylesheet" href="me.css">
+</head>
+<body>
+<form id="friendship-form" action="https://formspree.io/f/xvzgpgya" method="POST">
+    <div class="container" id="main-container">
+        <h1>Rate My Friendship</h1>
+        <p>How would you rate our friendship on a scale of 1-5 stars?</p>
+        
+       <div class="rating-container">
+            <div class="stars">
+                <input type="radio" id="star1" name="rating" value="1"><label for="star1" class="star" data-rating="1">★</label>
+                <input type="radio" id="star2" name="rating" value="2"><label for="star2" class="star" data-rating="2">★</label>
+                <input type="radio" id="star3" name="rating" value="3"><label for="star3" class="star" data-rating="3">★</label>
+                <input type="radio" id="star4" name="rating" value="4"><label for="star4" class="star" data-rating="4">★</label>
+                <input type="radio" id="star5" name="rating" value="5"><label for="star5" class="star" data-rating="5">★</label>
+            </div>
+            <div class="rating-text">Click on the stars to rate</div>
+        </div>
+
+        <div class="feedback-section">
+            <label for="friendship-feedback">What makes our friendship special? <span class="required">*</span></label>
+            <textarea id="friendship-feedback" name="feedback" placeholder="Share your thoughts about our friendship... (Required)" required></textarea>
+        </div>
+
+        <button type="submit" id="submit-rating" class="submit-btn">Submit Rating</button>
+    </div>
+</form>
+
+<div id="thank-you-message" class="thank-you" style="display: none;">
+    <h2>Thank you for rating our friendship! 🌟</h2>
+    <p>Your feedback means a lot to me.</p>
+    <div class="bff-text">I will try to make it better! ❤️</div>
+    <button id="next-button" class="next-btn" onclick="window.location.href='next_page.html'">Continue</button>
+</div>
+
+<script src="me.js"></script>
+</body>
+</html>
